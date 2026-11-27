@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="./assets/banner.png" alt="ARBOFF banner" width="100%"/>
+  <img src="https://raw.githubusercontent.com/Arboff/Arboff/main/assets/banner.png" alt="ARBOFF banner" width="100%"/>
 </p>
 
 <h1 align="center">ARBOFF</h1>
@@ -21,7 +21,7 @@
 
 ## 🧑‍💻 About Me
 
-<img src="./assets/coder-room.png" alt="coder room" align="right" width="280"/>
+<img src="https://raw.githubusercontent.com/Arboff/Arboff/main/assets/coder-room.png" alt="coder room" align="right" width="280"/>
 
 ```java
 public class Arboff {
