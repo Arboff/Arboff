@@ -1,7 +1,9 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=ARBOFF&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=Nikola%20Arbov%20%E2%80%A2%20Junior%20Developer&descAlignY=60&descSize=20&animation=fadeIn" width="100%"/>
+  <img src="./assets/banner.png" alt="ARBOFF banner" width="100%"/>
 </p>
+
+<h1 align="center">ARBOFF</h1>
 
 <p align="center">
   <a href="https://github.com/Arboff">
@@ -18,6 +20,8 @@
 ---
 
 ## 🧑‍💻 About Me
+
+<img src="./assets/coder-room.png" alt="coder room" align="right" width="280"/>
 
 ```java
 public class Arboff {
@@ -41,6 +45,8 @@ public class Arboff {
 - 👨‍💻 All of my projects live here → [github.com/Arboff](https://github.com/Arboff)
 - 💬 Ask me about **anything**
 - 📫 Reach me at **arboff@students.softuni.bg**
+
+<br clear="right"/>
 
 ---
 
@@ -75,7 +81,8 @@ public class Arboff {
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arboff&bg_color=0f0c29&color=ffffff&line=a78bfa&point=ffffff&area=true&hide_border=true" />
+  <b>Contributions</b><br/><br/>
+  <img width="100%" src="https://ghchart.rshah.org/a78bfa/arboff" alt="contribution chart" />
 </p>
 
 ---
@@ -84,7 +91,7 @@ public class Arboff {
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=arboff&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies" />
+    <img src="https://github-trophies.vercel.app/?username=arboff&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="trophies" />
   </a>
 </p>
 
